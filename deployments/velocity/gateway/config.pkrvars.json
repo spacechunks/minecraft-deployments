@@ -1,6 +1,6 @@
 {
   "name": "gateway",
-  "version": "2026.44.1",
+  "version": "2026.50.1",
   "velocity_version": "4.2.1-SNAPSHOT-31",
   "files": [
     {
@@ -8,8 +8,8 @@
       "destination": "/opt/velocity/plugins/gateway-0.1.0.jar"
     },
     {
-      "source": "spc-mc/plugins/velocity/viaversion-5.12.2.jar",
-      "destination": "/opt/velocity/plugins/viaversion-5.12.2.jar"
+      "source": "spc-mc/plugins/velocity/viaversion-5.13.0.jar",
+      "destination": "/opt/velocity/plugins/viaversion-5.13.0.jar"
     }
   ]
 }
