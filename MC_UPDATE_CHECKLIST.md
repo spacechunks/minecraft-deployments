@@ -4,6 +4,7 @@ If there is a new Minecraft version, ensure the steps below are completed. Order
 of time.
 
 - [ ] Update resource pack
+- [ ] Update BetterModel to a version that supports the latest MC release (it generates the pack for the robo model, thats why it's needed)
 - [ ] Update Velocity
   - [ ] Check if Java version has been bumped
   - [ ] Lobby proxy
