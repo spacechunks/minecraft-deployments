@@ -62,7 +62,7 @@ bundles:
       - name: bettermodel
         type: RESOURCEPACK
         source: local
-        path: "plugins/BetterModel/build.zip"
+        path: "plugins/BetterModel/pack.zip"
         delete-files:
           prefixes:
             - ".DS_Store"
